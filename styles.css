@@ -1,111 +1,38 @@
 .block-container {
-  max-width: 1200px;
-  padding-top: 2rem;
+  max-width: 1150px;
+  padding-top: 1.5rem;
 }
 
-.hero-kicker {
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #0F766E;
-  margin-bottom: 0.25rem;
-}
-
-.hero-title {
-  font-size: 2rem;
-  font-weight: 700;
-  margin: 0 0 0.25rem 0;
-}
-
-.hero-subtitle {
-  font-size: 0.95rem;
-  color: #5C564E;
-  margin: 0 0 1.2rem 0;
-}
-
-.kpi-grid,
-.lineage-grid {
-  display: grid;
-  gap: 0.85rem;
-  margin: 0.75rem 0 1.2rem 0;
-}
-
-.kpi-grid { grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); }
-.lineage-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-
-.kpi-card,
-.device-row,
-.lineage-card,
-.insight-banner {
-  background: #FFFFFF;
-  border: 1px solid #E2DBD0;
-  border-radius: 8px;
-  padding: 0.85rem 1rem;
-}
-
-.kpi-label {
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: #5C564E;
-}
-
-.kpi-value,
-.lineage-metric {
-  font-size: 1.45rem;
-  font-weight: 700;
-  margin: 0.25rem 0;
-}
-
-.kpi-delta,
-.device-detail,
-.lineage-note {
-  font-size: 0.8rem;
-  color: #5C564E;
-}
-
-.pos { color: #0F766E; font-weight: 600; }
-.neg { color: #C84B31; font-weight: 600; }
-
-.insight-banner {
-  border-left: 4px solid #0F766E;
-  margin-bottom: 1rem;
-  font-size: 0.92rem;
-}
-
-.device-row { margin-bottom: 0.6rem; }
-
-.device-label {
+.card-row {
   display: flex;
-  justify-content: space-between;
-  margin-bottom: 0.35rem;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0 20px 0;
 }
 
-.device-track {
-  height: 8px;
-  background: #EFECE4;
-  border-radius: 999px;
-  overflow: hidden;
-  margin-bottom: 0.3rem;
+.card {
+  flex: 1 1 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 14px 16px;
 }
 
-.device-track > span {
-  display: block;
-  height: 100%;
-  background: #0F766E;
+.card-label {
+  font-size: 0.8rem;
+  color: #555555;
 }
 
-.lineage-badge {
-  display: inline-block;
-  font-size: 0.72rem;
+.card-value {
+  font-size: 1.5rem;
   font-weight: 700;
-  text-transform: uppercase;
-  padding: 0.18rem 0.5rem;
-  border-radius: 999px;
-  margin-bottom: 0.4rem;
+  color: #111111;
 }
 
-.badge-bronze { background: #F5E6D3; color: #9A4E12; }
-.badge-silver { background: #E5E7EB; color: #374151; }
-.badge-gold { background: #D1FAE5; color: #0F766E; }
+.card-sub {
+  font-size: 0.8rem;
+  color: #666666;
+}
